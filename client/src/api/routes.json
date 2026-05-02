@@ -1,0 +1,21 @@
+{
+  "browser": {
+    "open":       { "method": "POST", "path": "/browser/open" },
+    "close":      { "method": "POST", "path": "/browser/close" },
+    "status":     { "method": "GET",  "path": "/browser/status" },
+    "navigate":   { "method": "POST", "path": "/browser/navigate" },
+    "back":       { "method": "POST", "path": "/browser/back" },
+    "forward":    { "method": "POST", "path": "/browser/forward" },
+    "refresh":    { "method": "POST", "path": "/browser/refresh" },
+    "screenshot": { "method": "GET",  "path": "/browser/screenshot" },
+    "js":         { "method": "POST", "path": "/browser/js" }
+  },
+  "interact": {
+    "click":  { "method": "POST", "path": "/interact/click" },
+    "type":   { "method": "POST", "path": "/interact/type" },
+    "scroll": { "method": "POST", "path": "/interact/scroll" }
+  },
+  "meta": {
+    "health": { "method": "GET", "path": "/health" }
+  }
+}
